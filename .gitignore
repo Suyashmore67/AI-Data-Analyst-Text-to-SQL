@@ -1,0 +1,26 @@
+venv/
+.env
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.pyc
+.DS_Store
+tempCodeRunnerFile.python
+
+# Local datasets and converted artifacts (keep sources out of git by default)
+data/*.csv
+data/*.xlsx
+data/*.xls
+data/*.parquet
+data/*.json
+data/converted/
+
+# Generated docs, runtime logs, and local scratch files
+*.docx
+AI_Data_Analyst_Complete_Architecture_and_Codebase_Guide.docx
+eval/execution_log.jsonl
+logs/
+*.log
+last_chart.html
+check.py

@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "dataset": "online_retail",
+    "question": "For each of the top 5 countries by revenue, show their top 3 products by revenue",
+    "feature": "CTE + window function",
+    "verified_with": "pandas (check.py)",
+    "note": "Matches exactly. Includes POSTAGE/CARRIAGE rows, which are not products."
+  },
+  {
+    "id": 2,
+    "dataset": "online_retail",
+    "question": "Of customers who first bought in January 2010, how many bought again in February?",
+    "feature": "cohort + join",
+    "verified_with": "pandas (check.py)",
+    "expected": "79 of 383"
+  },
+  {
+    "id": 3,
+    "dataset": "online_retail",
+    "question": "Which customers spent more than the average customer?",
+    "feature": "Scalar subquery or CTE comparing to AVG",
+    "verified_with": "pandas (check.py)",
+    "expected": "1209"
+  }
+]
